@@ -1,0 +1,61 @@
+/* (e) Page background, font, text color, alignment */
+body {
+  background-color: #eef3fb;
+  font-family: Arial, Helvetica, sans-serif;
+  color: #222222;
+  text-align: center;
+  margin: 0;
+  padding: 20px;
+  line-height: 1.6;
+}
+
+h1 {
+  color: #1a3c7a;
+}
+
+h2 {
+  color: #2b5cb8;
+  margin-top: 30px;
+}
+
+p {
+  max-width: 650px;
+  margin: 10px auto;
+}
+
+/* Image: padding and border */
+img {
+  padding: 10px;
+  border: 4px solid #1a3c7a;
+  border-radius: 8px;
+  background-color: #ffffff;
+}
+
+/* Lists: keep them neat and centered as blocks */
+ul, ol {
+  display: inline-block;
+  text-align: left;
+}
+
+/* Table: borders and padding */
+table {
+  margin: 15px auto;
+  border-collapse: collapse;
+  background-color: #ffffff;
+}
+
+caption {
+  font-weight: bold;
+  padding: 8px;
+  color: #1a3c7a;
+}
+
+th, td {
+  border: 1px solid #1a3c7a;
+  padding: 10px 16px;
+}
+
+th {
+  background-color: #1a3c7a;
+  color: #ffffff;
+}
